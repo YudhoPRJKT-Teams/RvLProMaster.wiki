@@ -3,5 +3,7 @@ Use this method to receive incoming updates using long polling ([wiki](https://e
 ```python
 from YudhoPRJKT import bot
 
-await bot.Updates.getUpdates(offset="<your currently offset>")
+update = await bot.Updates.getUpdates(offset="<your currently offset>")
+update.raw_data # if you want's to raw data
+update.pretty_print # if you want's to pretty print data
 ```

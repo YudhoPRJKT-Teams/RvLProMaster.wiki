@@ -14,13 +14,3 @@ sudo apt install python3-pip python3-venv -y
 python3 -m venv .venv
 source .venv/bin/activate
 ```
-### Steps 3
-#### Upgrade pip
-```bash
-pip install --upgrade pip
-```
-### Steps 4
-#### Install Module
-```bash
-pip install -r requirements.txt
-```

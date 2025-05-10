@@ -12,8 +12,8 @@ RvLProMaster is [Telegram Bot API](https://core.telegram.org/bots/api) using [ai
  - [Installing Modules](https://github.com/YudhoPRJKT-Teams/YudhoPRJKT/wiki/Requirements-Module)
 
 ##### Methods Bot
- - [getMe()](https://github.com/YudhoPRJKT-Teams/YudhoPRJKT/wiki/Using-Methods#getme)
- - [sendMessage()](https://github.com/YudhoPRJKT-Teams/YudhoPRJKT/wiki/Using-Methods#sendmessage)
+ - [getMe](https://github.com/YudhoPRJKT-Teams/YudhoPRJKT/wiki/Using-Methods#getme)
+ - [sendMessage](https://github.com/YudhoPRJKT-Teams/YudhoPRJKT/wiki/Using-Methods#sendmessage)
 
 ##### Updates Bot
- - [getUpdates()](https://github.com/YudhoPRJKT-Teams/YudhoPRJKT/wiki/Using-Updates#getupdates)
+ - [getUpdates](https://github.com/YudhoPRJKT-Teams/YudhoPRJKT/wiki/Using-Updates#getupdates)

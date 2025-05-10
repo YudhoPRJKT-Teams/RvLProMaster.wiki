@@ -1,3 +1,16 @@
+#### Keep Running BOT
+```python
+from YudhoPRJKT import RunBOT
+import asyncio
+
+<code puts in here>
+if __name__ == "__main__":
+ try:
+  asyncio.run(RunBOT(always_run=True, save
+ except KeyboardInterrupt:
+  print('\nBot Stopped')
+```
+
 #### Handle Message
 ```python
 from YudhoPRJKT import RunBOT, Message, bot
@@ -10,3 +23,4 @@ async def command_start():
   "MarkdownV2",
   reply_message=Message.message_id,
 )
+```

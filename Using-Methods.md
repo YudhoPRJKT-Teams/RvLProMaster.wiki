@@ -1,4 +1,5 @@
-### Using This Methods For send Message
+### sendMessage
+using this methods for sending the message
 ```python
 from YudhoPRJKT import bot, Message
 

@@ -3,7 +3,8 @@
 from YudhoPRJKT import RunBOT
 import asyncio
 
-<code puts in here>
+# <code puts in here>
+
 if __name__ == "__main__":
  try:
   asyncio.run(RunBOT(always_run=True, save

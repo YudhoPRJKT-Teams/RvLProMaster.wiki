@@ -1,4 +1,4 @@
-**First You Need Creating Virtual Environment**
+**Before You Using This Bot Please create virtual environment using this command**
 
 **Steps 1**
 **Install Package**

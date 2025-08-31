@@ -1,18 +1,18 @@
-#### Keep Running BOT
+**Keep Running BOT**
 ```python
 from YudhoPRJKT import RunBOT
 import asyncio
 
-# <code puts in here>
+**<code puts in here>**
 
 if __name__ == "__main__":
  try:
-  asyncio.run(RunBOT(always_run=True, save
+  asyncio.run(RunBOT(always_run=True, save_polling=True)
  except KeyboardInterrupt:
   print('\nBot Stopped')
 ```
 
-#### Handle Message
+**Handle Message**
 ```python
 from YudhoPRJKT import RunBOT, Message, bot
 

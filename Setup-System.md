@@ -5,7 +5,7 @@
 ```bash
 sudo apt update
 sudo apt upgrade -y
-sudo apt install python3-pip python3-venv build-essential libc6-dev libssl-dev -y
+sudo apt install python3-pip python3-venv build-essential libc6-dev libssl-dev libc++1 libc++abi1 -y
 ```
 
 **Steps 2**
